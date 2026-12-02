@@ -1,8 +1,8 @@
 # 👋 Hey there! I'm Samuel Oduro Boakye
 
 <div align="center">
-  
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Software+Engineer;Problem+Solver;Code+Craftsman)](https://git.io/typing-svg)
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Software+Engineer;QA+%26+Test+Automation+Engineer;Breaking+things+so+users+don't)](https://git.io/typing-svg)
 
 </div>
 
@@ -10,28 +10,66 @@
 
 ## 🚀 About Me
 
-**Software Engineer** passionate about building clean, efficient solutions. I enjoy tackling complex problems and turning ideas into working software.
+**Software Engineer focused on Quality Assurance.** I build software, and I make sure it works for real users. I've worked as a developer, so I test with an engineer's view of the code: I read it, automate the repetitive checks, and spend manual effort on the edge cases that scripts miss.
+
+- 🧪 Full QA across **web and mobile**, from planning tests to signing off a release
+- 🤖 Test automation with **Selenium, Playwright, Appium and Maestro**
+- 🔍 Manual, exploratory, regression and acceptance testing
+- 🐞 Clear bug reports with steps to reproduce that developers can act on quickly
 
 ```javascript
 const samuel = {
-    role: "Software Engineer",
+    role: "Software Engineer | QA Engineer",
     location: "Ghana 🇬🇭",
-    focus: "Web & Mobile Development",
-    languages: ["TypeScript", "Dart", "Java"],
-    currentlyLearning: "Flutter"
+    focus: ["Test Automation", "Manual Testing", "Web & Mobile QA"],
+    automation: {
+        web: ["Selenium", "Playwright"],
+        mobile: ["Appium", "Maestro"]
+    },
+    manual: ["Exploratory", "Regression", "Smoke", "UAT"],
+    languages: ["TypeScript", "JavaScript", "Dart", "Java"],
+    motto: "If it isn't tested, it's broken"
 };
 ```
 
 ---
 
-## 🛠️ Tech Stack
+## 🧪 QA & Testing
+
+<div align="center">
+
+### Automation
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logoColor=white)
+![Appium](https://img.shields.io/badge/Appium-662D91?style=for-the-badge&logo=appium&logoColor=white)
+![Maestro](https://img.shields.io/badge/Maestro-1E1E2E?style=for-the-badge&logoColor=white)
+
+### Manual & Process
+![Manual Testing](https://img.shields.io/badge/Manual_Testing-FF6F00?style=for-the-badge&logoColor=white)
+![Exploratory](https://img.shields.io/badge/Exploratory_Testing-8E24AA?style=for-the-badge&logoColor=white)
+![Regression](https://img.shields.io/badge/Regression_Testing-00897B?style=for-the-badge&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+
+</div>
+
+| Area | What I do |
+|------|-----------|
+| **Web** | Cross-browser end-to-end tests with Playwright and Selenium |
+| **Mobile** | Android and iOS flows with Appium and Maestro |
+| **Manual** | Test cases, exploratory sessions, regression and smoke runs, UAT |
+| **Process** | Ticket verification, bug triage, clear reproducible bug reports |
+
+---
+
+## 🛠️ Engineering Stack
 
 <div align="center">
 
 ### Languages
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Java](https://img.shields.io/badge/Java-00599C?style=for-the-badge&logo=java%2B%2B&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ### Frameworks & Tools
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -39,8 +77,6 @@ const samuel = {
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-
-### Styling
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 </div>
@@ -60,11 +96,11 @@ const samuel = {
 
 ---
 
-## 💭 Development Motto
+## 💭 Motto
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=2000&color=06D6A0&center=true&vCenter=true&width=600&height=60&lines=Slow+is+smooth%2C+smooth+is+fast" alt="Development Motto" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=2000&color=06D6A0&center=true&vCenter=true&width=600&height=60&lines=Slow+is+smooth%2C+smooth+is+fast;Test+early%2C+test+often" alt="Motto" />
 
 </div>
 
@@ -84,9 +120,8 @@ const samuel = {
 
 <div align="center">
 
-**Thanks for visiting!** 
+**Thanks for visiting!**
 
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=samuel1796.samuel1796&left_color=blue&right_color=green)
-.
-</div>
 
+</div>
